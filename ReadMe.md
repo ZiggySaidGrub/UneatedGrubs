@@ -1,3 +1,3 @@
 # UneatedGrubs
 
-A mod for the game Hollow Knight.
+Keeps the Grubs in Grubhome without Grubfather eating them.
